@@ -1,0 +1,15 @@
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.csproj.AssemblyReference.cache
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.LoginForm.resources
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.Properties.Resources.resources
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.csproj.GenerateResource.cache
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.csproj.CoreCompileInputs.cache
+C:\Users\polin\OneDrive\Рабочий стол\Практика\bin\Debug\Практика.exe.config
+C:\Users\polin\OneDrive\Рабочий стол\Практика\bin\Debug\Практика.exe
+C:\Users\polin\OneDrive\Рабочий стол\Практика\bin\Debug\Практика.pdb
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.exe
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.pdb
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.AdminForm.resources
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.WarehouseWorkerForm.resources
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.PartnerForm.resources
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.ManagerForm.resources
+C:\Users\polin\OneDrive\Рабочий стол\Практика\obj\Debug\Практика.SupplierForm.resources
